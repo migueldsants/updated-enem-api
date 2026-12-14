@@ -4,9 +4,9 @@
     "year": 2024,
     "language": null,
     "discipline": "matematica",
-    "context": "Uma criança, utilizando um aplicativo, escreveu uma mensagem para enviar a um amigo. Essa mensagem foi escrita seguindo estas etapas:\n\n![](https://enem.dev/2024/questions/142/df046331-e714-41a9-81de-0f5f026218bd.png)\n\nA criança seguiu copiando e colando, em cada etapa, o que tinha no visor na etapa imediatamente anterior, até concluir a 20ª etapa. Em seguida, enviou a mensagem.",
+    "context": "Uma criança, utilizando um aplicativo, escreveu uma mensagem para enviar a um amigo. Essa mensagem foi escrita seguindo estas etapas:\n\n![](https://enem.dev/2024/questions/142/5bdffba3-2b40-4d55-8748-bc5fcc1ec19c.png)\n\nA criança seguiu copiando e colando, em cada etapa, o que tinha no visor na etapa imediatamente anterior, até concluir a 20ª etapa. Em seguida, enviou a mensagem.",
     "files": [
-        "https://enem.dev/2024/questions/142/df046331-e714-41a9-81de-0f5f026218bd.png"
+        "https://enem.dev/2024/questions/142/5bdffba3-2b40-4d55-8748-bc5fcc1ec19c.png"
     ],
     "correctAlternative": "A",
     "alternativesIntroduction": "Qual foi o total de figuras contidas na mensagem enviada?",
