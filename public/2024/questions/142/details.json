@@ -4,38 +4,40 @@
     "year": 2024,
     "language": null,
     "discipline": "matematica",
-    "context": "Uma criança, utilizando um aplicativo, escreveu uma\nmensagem para enviar a um amigo. Essa mensagem foi\nescrita seguindo estas etapas:\n\nEtapas\nVisor de escrita\n\n1ª etapa: inseriu três fi guras\ndo tipo\n no visor de\nescrita da mensagem;\n\n2ª etapa: copiou o que havia\ninserido anteriormente e\ncolou (inseriu o que havia\ncopiado) ao lado;\n\n3ª etapa: copiou o que tinha\nno visor na 2ª etapa e colou\nao lado.\n\nA criança seguiu copiando e colando, em cada etapa,\no que tinha no visor na etapa imediatamente anterior, até\nconcluir a 20ª etapa. Em seguida, enviou a mensagem.",
-    "files": [],
+    "context": "Uma criança, utilizando um aplicativo, escreveu uma mensagem para enviar a um amigo. Essa mensagem foi escrita seguindo estas etapas:\n\n![](https://enem.dev/2024/questions/142/5bdffba3-2b40-4d55-8748-bc5fcc1ec19c.png)\n\nA criança seguiu copiando e colando, em cada etapa, o que tinha no visor na etapa imediatamente anterior, até concluir a 20ª etapa. Em seguida, enviou a mensagem.",
+    "files": [
+        "https://enem.dev/2024/questions/142/5bdffba3-2b40-4d55-8748-bc5fcc1ec19c.png"
+    ],
     "correctAlternative": "A",
     "alternativesIntroduction": "Qual foi o total de figuras contidas na mensagem enviada?",
     "alternatives": [
         {
             "letter": "A",
-            "text": "3 × 219",
+            "text": "3 × 2¹⁹",
             "file": null,
             "isCorrect": true
         },
         {
             "letter": "B",
-            "text": "3 × 220",
+            "text": "3 × 2²⁰",
             "file": null,
             "isCorrect": false
         },
         {
             "letter": "C",
-            "text": "3 × 221",
+            "text": "3 × 2²¹",
             "file": null,
             "isCorrect": false
         },
         {
             "letter": "D",
-            "text": "3 × 220 − 1",
+            "text": "3 × 2²⁰ − 1",
             "file": null,
             "isCorrect": false
         },
         {
             "letter": "E",
-            "text": "3 × 220 − 3",
+            "text": "3 × 2²⁰ − 3",
             "file": null,
             "isCorrect": false
         }

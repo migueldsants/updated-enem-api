@@ -4,12 +4,12 @@
     "year": 2024,
     "language": null,
     "discipline": "matematica",
-    "context": "Uma indústria faz uma parceria com uma distribuidora\nde sucos para lançar no mercado dois tipos de\nembalagens. Para a fabricação dessas embalagens,\na indústria dispõe de folhas de alumínio retangulares,\nde dimensões 10 cm por 20 cm. Cada uma dessas\nfolhas é utilizada para formar a superfície lateral da\nembalagem, em formato de cilindro circular reto, que\nposteriormente recebe fundo e tampa circulares. A figura\nilustra, dependendo de qual das duas extensões será\nutilizada como altura, as duas opções para formar a\npossível embalagem.\n\n![](https://enem.dev/2024/questions/175/ad9a2a9e-5cba-4c7c-a143-8baa3bfa1c3d.png)",
+    "context": "Uma indústria faz uma parceria com uma distribuidora de sucos para lançar no mercado dois tipos de embalagens. Para a fabricação dessas embalagens, a indústria dispõe de folhas de alumínio retangulares, de dimensões 10 cm por 20 cm. Cada uma dessas folhas é utilizada para formar a superfície lateral da embalagem, em formato de cilindro circular reto, que posteriormente recebe fundo e tampa circulares. A figura ilustra, dependendo de qual das duas extensões será utilizada como altura, as duas opções para formar a possível embalagem.\n\n![](https://enem.dev/2024/questions/175/ad9a2a9e-5cba-4c7c-a143-8baa3bfa1c3d.png)",
     "files": [
         "https://enem.dev/2024/questions/175/ad9a2a9e-5cba-4c7c-a143-8baa3bfa1c3d.png",
-        "https://enem.dev/2024/questions/175/c0bd5bba-c856-4c0b-94a2-138e4d319c6b.png",
-        "https://enem.dev/2024/questions/175/008f1148-7c07-4d2e-be13-ec27ccb1fd37.png",
-        "https://enem.dev/2024/questions/175/3266bf0f-ff48-4241-966a-912e96c9f26a.png"
+        "https://enem.dev/2024/questions/175/6cae7dac-9fda-466b-b2e5-f738d26e860a.png",
+        "https://enem.dev/2024/questions/175/0c7023dc-682b-481b-8bdd-67caf235f311.png",
+        "https://enem.dev/2024/questions/175/26aeea9d-79b5-4f18-9021-1784b590d5c4.png"
     ],
     "correctAlternative": "D",
     "alternativesIntroduction": "Dentre essas duas embalagens, a de maior capacidade apresentará volume, em centímetro cúbico, igual a",
@@ -29,19 +29,19 @@
         {
             "letter": "C",
             "text": null,
-            "file": "https://enem.dev/2024/questions/175/c0bd5bba-c856-4c0b-94a2-138e4d319c6b.png",
+            "file": "https://enem.dev/2024/questions/175/6cae7dac-9fda-466b-b2e5-f738d26e860a.png",
             "isCorrect": false
         },
         {
             "letter": "D",
             "text": null,
-            "file": "https://enem.dev/2024/questions/175/008f1148-7c07-4d2e-be13-ec27ccb1fd37.png",
+            "file": "https://enem.dev/2024/questions/175/0c7023dc-682b-481b-8bdd-67caf235f311.png",
             "isCorrect": true
         },
         {
             "letter": "E",
             "text": null,
-            "file": "https://enem.dev/2024/questions/175/3266bf0f-ff48-4241-966a-912e96c9f26a.png",
+            "file": "https://enem.dev/2024/questions/175/26aeea9d-79b5-4f18-9021-1784b590d5c4.png",
             "isCorrect": false
         }
     ]

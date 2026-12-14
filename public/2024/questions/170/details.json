@@ -4,10 +4,10 @@
     "year": 2024,
     "language": null,
     "discipline": "matematica",
-    "context": "Em uma região com grande incidência de terremotos, observou-se que dois terremotos ocorridos apresentaram\nmagnitudes M1 e M2, medidos segundo a escala Richter, e liberaram energias iguais a E1 e E2, respectivamente. Entre\nos estudiosos do assunto, é conhecida uma expressão algébrica relacionando esses valores dada por\n\n2\n3\n\nM\nM\nE\n\nE\n2\n1\n2\n\nEstudos mais abrangentes observaram que o primeiro terremoto apresentou a magnitude M1 = 6,9 e a energia\nliberada foi um décimo da observada no segundo terremoto.",
+    "context": "Em uma região com grande incidência de terremotos, observou-se que dois terremotos ocorridos apresentaram magnitudes M₁ e M₂, medidos segundo a escala Richter, e liberaram energias iguais a E₁ e E₂, respectivamente. Entre os estudiosos do assunto, é conhecida uma expressão algébrica relacionando esses valores dada por\n\nM₂ − M₁ = 2/3 · log (E₂ / E₁)\n\nEstudos mais abrangentes observaram que o primeiro terremoto apresentou a magnitude M₁ = 6,9 e a energia liberada foi um décimo da observada no segundo terremoto.",
     "files": [],
     "correctAlternative": "C",
-    "alternativesIntroduction": "O valor aproximado da magnitude M2 do segundo terremoto, expresso com uma casa decimal, é igual a",
+    "alternativesIntroduction": "O valor aproximado da magnitude M₂ do segundo terremoto, expresso com uma casa decimal, é igual a",
     "alternatives": [
         {
             "letter": "A",

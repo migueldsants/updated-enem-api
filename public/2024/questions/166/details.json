@@ -4,13 +4,13 @@
     "year": 2024,
     "language": null,
     "discipline": "matematica",
-    "context": "A densidade demográfica de uma região é definida\ncomo sendo a razão entre o número de habitantes dessa\nregião e sua área, expressa na unidade habitantes por\nquilômetro quadrado.\n\nUma região R é subdividida em várias outras, sendo\numa delas a região Q. A área de Q é igual a três quartos da\nárea de R, e o número de habitantes de Q é igual à metade\ndo número de habitantes de R. As densidades demográficas\ncorrespondentes a essas regiões são denotadas por d(Q)\ne d(R).",
+    "context": "A densidade demográfica de uma região é definida como sendo a razão entre o número de habitantes dessa região e sua área, expressa na unidade habitantes por quilômetro quadrado.\n\nUma região R é subdividida em várias outras, sendo uma delas a região Q. A área de Q é igual a três quartos da área de R, e o número de habitantes de Q é igual à metade do número de habitantes de R. As densidades demográficas correspondentes a essas regiões são denotadas por d(Q) e d(R).",
     "files": [
-        "https://enem.dev/2024/questions/166/14e59975-df56-4861-a7a0-15c1090af887.png",
-        "https://enem.dev/2024/questions/166/2d6b2df6-7112-46de-9d6c-a2cdcfd4893f.png",
-        "https://enem.dev/2024/questions/166/af8ef859-1aaa-40da-9b8c-969c994be1d5.png",
-        "https://enem.dev/2024/questions/166/31accf5b-9ff9-4a16-9d14-930dc496d02f.png",
-        "https://enem.dev/2024/questions/166/cf78846f-004b-4d2e-a19e-6fd638e39128.png"
+        "https://enem.dev/2024/questions/166/3ad477a9-d40b-40c9-a2d5-5a14a3a64cc4.png",
+        "https://enem.dev/2024/questions/166/48a057ea-e551-4496-94f2-be7f091bcc66.png",
+        "https://enem.dev/2024/questions/166/f7d1d934-ec22-41c4-85e7-2ad84943ac7c.png",
+        "https://enem.dev/2024/questions/166/3b682537-f912-43fc-9756-66058d5b21c9.png",
+        "https://enem.dev/2024/questions/166/ae063f91-a6aa-4248-90ff-e33ba3fa2cf5.png"
     ],
     "correctAlternative": "E",
     "alternativesIntroduction": "A expressão que relaciona d(Q) e d(R) é",
@@ -18,31 +18,31 @@
         {
             "letter": "A",
             "text": null,
-            "file": "https://enem.dev/2024/questions/166/14e59975-df56-4861-a7a0-15c1090af887.png",
+            "file": "https://enem.dev/2024/questions/166/3ad477a9-d40b-40c9-a2d5-5a14a3a64cc4.png",
             "isCorrect": false
         },
         {
             "letter": "B",
             "text": null,
-            "file": "https://enem.dev/2024/questions/166/2d6b2df6-7112-46de-9d6c-a2cdcfd4893f.png",
+            "file": "https://enem.dev/2024/questions/166/48a057ea-e551-4496-94f2-be7f091bcc66.png",
             "isCorrect": false
         },
         {
             "letter": "C",
             "text": null,
-            "file": "https://enem.dev/2024/questions/166/af8ef859-1aaa-40da-9b8c-969c994be1d5.png",
+            "file": "https://enem.dev/2024/questions/166/f7d1d934-ec22-41c4-85e7-2ad84943ac7c.png",
             "isCorrect": false
         },
         {
             "letter": "D",
             "text": null,
-            "file": "https://enem.dev/2024/questions/166/31accf5b-9ff9-4a16-9d14-930dc496d02f.png",
+            "file": "https://enem.dev/2024/questions/166/3b682537-f912-43fc-9756-66058d5b21c9.png",
             "isCorrect": false
         },
         {
             "letter": "E",
             "text": null,
-            "file": "https://enem.dev/2024/questions/166/cf78846f-004b-4d2e-a19e-6fd638e39128.png",
+            "file": "https://enem.dev/2024/questions/166/ae063f91-a6aa-4248-90ff-e33ba3fa2cf5.png",
             "isCorrect": true
         }
     ]

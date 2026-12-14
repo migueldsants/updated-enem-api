@@ -4,13 +4,13 @@
     "year": 2024,
     "language": null,
     "discipline": "matematica",
-    "context": "Um hospital tem 7 médicos cardiologistas e 6 médicos\nneurologistas em seu quadro de funcionários. Para\nexecutar determinada atividade, a direção desse hospital\nformará uma equipe com 5 médicos, sendo, pelo menos,\n3 cardiologistas.",
+    "context": "Um hospital tem 7 médicos cardiologistas e 6 médicos neurologistas em seu quadro de funcionários. Para executar determinada atividade, a direção desse hospital formará uma equipe com 5 médicos, sendo, pelo menos, 3 cardiologistas.",
     "files": [
-        "https://enem.dev/2024/questions/180/9f6e3873-a204-461f-ac7f-3518224d8b76.png",
-        "https://enem.dev/2024/questions/180/88b9afa1-5e86-41ff-b350-6bb73c7ca6f8.png",
-        "https://enem.dev/2024/questions/180/b3bf0554-b09f-4b68-a460-13cd20a043c8.png",
-        "https://enem.dev/2024/questions/180/e6a033c3-a182-4726-91b2-b96fafe211c7.png",
-        "https://enem.dev/2024/questions/180/40b9ac46-b774-4a59-86a9-cd8561818770.png"
+        "https://enem.dev/2024/questions/180/d83c14aa-9ad3-42e3-9c80-1bfed7e3f428.png",
+        "https://enem.dev/2024/questions/180/92cef71c-0888-4423-a41f-dc9fd5156626.png",
+        "https://enem.dev/2024/questions/180/5988a63f-3531-4ded-be70-5a1dd7bb2964.png",
+        "https://enem.dev/2024/questions/180/671f7ba7-7ba5-4710-8e89-6d1eca44333d.png",
+        "https://enem.dev/2024/questions/180/22f5ae61-e6af-4127-8f4f-183ec7c03ca3.png"
     ],
     "correctAlternative": "E",
     "alternativesIntroduction": "A expressão numérica que representa o número máximo de maneiras distintas de formar essa equipe é",
@@ -18,31 +18,31 @@
         {
             "letter": "A",
             "text": null,
-            "file": "https://enem.dev/2024/questions/180/9f6e3873-a204-461f-ac7f-3518224d8b76.png",
+            "file": "https://enem.dev/2024/questions/180/d83c14aa-9ad3-42e3-9c80-1bfed7e3f428.png",
             "isCorrect": false
         },
         {
             "letter": "B",
             "text": null,
-            "file": "https://enem.dev/2024/questions/180/88b9afa1-5e86-41ff-b350-6bb73c7ca6f8.png",
+            "file": "https://enem.dev/2024/questions/180/92cef71c-0888-4423-a41f-dc9fd5156626.png",
             "isCorrect": false
         },
         {
             "letter": "C",
             "text": null,
-            "file": "https://enem.dev/2024/questions/180/b3bf0554-b09f-4b68-a460-13cd20a043c8.png",
+            "file": "https://enem.dev/2024/questions/180/5988a63f-3531-4ded-be70-5a1dd7bb2964.png",
             "isCorrect": false
         },
         {
             "letter": "D",
             "text": null,
-            "file": "https://enem.dev/2024/questions/180/e6a033c3-a182-4726-91b2-b96fafe211c7.png",
+            "file": "https://enem.dev/2024/questions/180/671f7ba7-7ba5-4710-8e89-6d1eca44333d.png",
             "isCorrect": false
         },
         {
             "letter": "E",
             "text": null,
-            "file": "https://enem.dev/2024/questions/180/40b9ac46-b774-4a59-86a9-cd8561818770.png",
+            "file": "https://enem.dev/2024/questions/180/22f5ae61-e6af-4127-8f4f-183ec7c03ca3.png",
             "isCorrect": true
         }
     ]
