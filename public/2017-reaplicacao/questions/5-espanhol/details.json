@@ -6,7 +6,7 @@
     "discipline": "linguagens",
     "context": "Un gran disco rojo, siluetas de manos y figuras\nanimales que decoran las paredes de diferentes cuevas\ndel norte de España son las pinturas rupestres más\nantiguas jamás halladas.\n\nHasta ahora se creía que — con una antigüedad de\nentre 20 000 y 25 000 años — las pinturas rupestres más\nantiguas estaban en cuevas de Francia y Portugal.\n\nLas fechas en las que, según el nuevo hallazgo,\nse dibujaron estas pinturas coinciden con la primera\nmigración conocida de los humanos modernos (los Homo\nsapiens) a Europa desde África. Pero hace 40 000 años,\nsus primos los neandertales todavía vivían en lo que hoy\nes España.\n\nEn estas pinturas pueden estar alguna de las claves\npara entender el desarrollo de la historia humana. Pero\nsi, por el contrario, se comprueba que los artistas fueron\nlos neandertales, el hallazgo “añade un nuevo elemento\na nuestro conocimiento sobre sus capacidades y su\nsofisticación”. Eso indicaría que el pensamiento humano,\nabstracto y avanzado, y probablemente también el\nlenguaje, surgieron cientos de miles de años antes de lo\nque se creía.\n\nDisponível em: www.bbc.co.uk. Acesso em: 15 jun. 2012 (adaptado).",
     "files": [],
-    "correctAlternative": "B",
+    "correctAlternative": "C",
     "alternativesIntroduction": "A pintura rupestre é uma arte pré-histórica por meio\nda qual nossos ancestrais retratavam seu entorno,\nseu cotidiano, suas crenças. O achado arqueológico\napresentado no texto pode ser de grande relevância por",
     "alternatives": [
         {
@@ -19,13 +19,13 @@
             "letter": "B",
             "text": "comprovar a sofisticação artística e a capacidade criativa dos neandertais.",
             "file": null,
-            "isCorrect": true
+            "isCorrect": false
         },
         {
             "letter": "C",
             "text": "ressignificar o conhecimento sobre o desenvolvimento do pensamento e da linguagem.",
             "file": null,
-            "isCorrect": false
+            "isCorrect": true
         },
         {
             "letter": "D",

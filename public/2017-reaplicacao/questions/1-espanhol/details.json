@@ -6,7 +6,7 @@
     "discipline": "linguagens",
     "context": "CIUDAD DE MÉXICO — José Rodríguez camina\njunto a su nieto frente al altar gigante con ofrendas del Día\nde los Muertos en el Zócalo de la capital mexicana, una\ntradición prehispánica que ocurre el 1 y 2 de noviembre\nde cada año. “Vengo con mi nieto porque quiero que\nvea que en México la muerte no sólo es lo que ve en los\nnoticieros”, comenta.\n\nMéxico consagra los dos primeros días de noviembre\na homenajear a sus muertos. Las familias disponen\ncoloridas mesas con las bebidas, platillos, frutas o\ncigarrillos favoritos de sus difuntos. Algunas incluso lo\nhacen directamente en los cementerios, a cuyas puertas\nse agolpan músicos para llevar serenatas a los muertos.\nToneladas de cempazuchitl, una flor amarilla, son usadas\npara tapizar los panteones.\n\nEs una fiesta para celebrar a quienes se han ido.\nAunque cada vez es más palpable la influencia de\nHalloween, México se resiste a las tendencias que llegan\ndel vecino Estados Unidos y conserva una de las fiestas\nmás coloristas de su calendario, el Día de los Muertos.\n\nUn estudio de la Procuraduría de Defensa del\nConsumidor (Profeco) elaborado en octubre de 2009\nreveló que el 81 por ciento de los casi 300 encuestados\nen 29 de los 32 estados mexicanos celebran el Día de los\nMuertos, frente al cuatro por ciento que se decantó por\nHalloween.\n\nSANTACRUZ, L. A. Disponível em: http://noticias.univision.com.\nAcesso em: 16 jan. 2011 (adaptado).",
     "files": [],
-    "correctAlternative": "B",
+    "correctAlternative": "E",
     "alternativesIntroduction": "O Día de los Muertos é uma tradicional manifestação\ncultural do México. De acordo com a notícia, essa festa\nperdura devido",
     "alternatives": [
         {
@@ -19,7 +19,7 @@
             "letter": "B",
             "text": "aos estudos que reafirmam a importância desse dia para a cultura mexicana.",
             "file": null,
-            "isCorrect": true
+            "isCorrect": false
         },
         {
             "letter": "C",
@@ -37,7 +37,7 @@
             "letter": "E",
             "text": "ao engajamento da população em propagar uma crença tradicional anterior à colonização.",
             "file": null,
-            "isCorrect": false
+            "isCorrect": true
         }
     ]
 }
