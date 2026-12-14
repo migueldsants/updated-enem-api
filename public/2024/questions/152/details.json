@@ -4,40 +4,40 @@
     "year": 2024,
     "language": null,
     "discipline": "matematica",
-    "context": "O gráfico apresenta o valor total de exportações e o\nvalor total de importações, ao longo de um período, em\nbilhão de dólares. O saldo da balança comercial brasileira\né dado pelo valor total de exportações menos o valor total\nde importações num mesmo período.\n\nValor total de exportações e importações\n\n![](https://enem.dev/2024/questions/152/2d332a4f-1382-4657-b54f-cda5fd971659.png)\n\nDisponível em: http://blogs.estadao.com.br.\n\nAcesso em: 20 fev. 2013 (adaptado).\n\nConsidere que os saldos da balança comercial\nbrasileira, nos três meses destacados no gráfico, sejam\nrepresentados por:\n\n•\t S1: saldo em junho de 2009;\n•\t S2: saldo em janeiro de 2010;\n•\t S3: saldo em junho de 2010.",
+    "context": "O gráfico apresenta o valor total de exportações e o valor total de importações, ao longo de um período, em bilhão de dólares. O saldo da balança comercial brasileira é dado pelo valor total de exportações menos o valor total de importações num mesmo período.\n\nValor total de exportações e importações\n\n![](https://enem.dev/2024/questions/152/2d332a4f-1382-4657-b54f-cda5fd971659.png)\n\nDisponível em: http://blogs.estadao.com.br. Acesso em: 20 fev. 2013 (adaptado).\n\nConsidere que os saldos da balança comercial brasileira, nos três meses destacados no gráfico, sejam representados por:\n\n•\t S₁: saldo em junho de 2009;\n•\t S₂: saldo em janeiro de 2010;\n•\t S₃: saldo em junho de 2010.",
     "files": [
         "https://enem.dev/2024/questions/152/2d332a4f-1382-4657-b54f-cda5fd971659.png"
     ],
     "correctAlternative": "A",
-    "alternativesIntroduction": "A ordenação dos saldos S1, S2 e S3, do maior para o menor, é",
+    "alternativesIntroduction": "A ordenação dos saldos S₁, S₂ e S₃, do maior para o menor, é",
     "alternatives": [
         {
             "letter": "A",
-            "text": "S1, S3 e S2.",
+            "text": "S₁, S₃ e S₂.",
             "file": null,
             "isCorrect": true
         },
         {
             "letter": "B",
-            "text": "S2, S1 e S3.",
+            "text": "S₂, S₁ e S₃.",
             "file": null,
             "isCorrect": false
         },
         {
             "letter": "C",
-            "text": "S2, S3 e S1.",
+            "text": "S₂, S₃ e S₁.",
             "file": null,
             "isCorrect": false
         },
         {
             "letter": "D",
-            "text": "S3, S1 e S2.",
+            "text": "S₃, S₁ e S₂.",
             "file": null,
             "isCorrect": false
         },
         {
             "letter": "E",
-            "text": "S3, S2 e S1.",
+            "text": "S₃, S₂ e S₁.",
             "file": null,
             "isCorrect": false
         }

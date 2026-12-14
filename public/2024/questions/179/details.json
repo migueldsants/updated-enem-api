@@ -4,38 +4,38 @@
     "year": 2024,
     "language": null,
     "discipline": "matematica",
-    "context": "Uma empresa de engenharia foi contratada para\nrealizar um serviço no valor de R$ 71 250,00. Os sócios da\nempresa decidiram que 40% desse valor seria destinado ao\npagamento de três engenheiros que gerenciaram o serviço.\nO pagamento para cada um deles será feito de forma\ndiretamente proporcional ao total de horas trabalhadas.\nO número de dias e o número de horas diárias\ntrabalhadas pelos engenheiros foram, respectivamente:",
+    "context": "Uma empresa de engenharia foi contratada para realizar um serviço no valor de R$ 71 250,00. Os sócios da empresa decidiram que 40% desse valor seria destinado ao pagamento de três engenheiros que gerenciaram o serviço. O pagamento para cada um deles será feito de forma diretamente proporcional ao total de horas trabalhadas. O número de dias e o número de horas diárias trabalhadas pelos engenheiros foram, respectivamente:\n\n• engenheiro I: 4 dias, numa jornada de 5 horas e meia por dia;\n• engenheiro II: 5 dias, numa jornada de 4 horas por dia;\n• engenheiro III: 6 dias, numa jornada de 2 horas e meia por dia.",
     "files": [],
     "correctAlternative": "C",
     "alternativesIntroduction": "Qual a maior diferença, em real, entre os valores recebidos por esse serviço entre dois desses engenheiros?",
     "alternatives": [
         {
             "letter": "A",
-            "text": "1 000",
+            "text": "1 000",
             "file": null,
             "isCorrect": false
         },
         {
             "letter": "B",
-            "text": "1 500",
+            "text": "1 500",
             "file": null,
             "isCorrect": false
         },
         {
             "letter": "C",
-            "text": "3 500",
+            "text": "3 500",
             "file": null,
             "isCorrect": true
         },
         {
             "letter": "D",
-            "text": "3 800",
+            "text": "3 800",
             "file": null,
             "isCorrect": false
         },
         {
             "letter": "E",
-            "text": "5 250",
+            "text": "5 250",
             "file": null,
             "isCorrect": false
         }
